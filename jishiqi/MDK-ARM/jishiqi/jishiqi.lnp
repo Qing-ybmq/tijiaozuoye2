@@ -1,0 +1,25 @@
+--cpu Cortex-M3
+"jishiqi\startup_stm32f103xb.o"
+"jishiqi\main.o"
+"jishiqi\gpio.o"
+"jishiqi\tim.o"
+"jishiqi\stm32f1xx_it.o"
+"jishiqi\stm32f1xx_hal_msp.o"
+"jishiqi\stm32f1xx_hal_gpio_ex.o"
+"jishiqi\stm32f1xx_hal_tim.o"
+"jishiqi\stm32f1xx_hal_tim_ex.o"
+"jishiqi\stm32f1xx_hal.o"
+"jishiqi\stm32f1xx_hal_rcc.o"
+"jishiqi\stm32f1xx_hal_rcc_ex.o"
+"jishiqi\stm32f1xx_hal_gpio.o"
+"jishiqi\stm32f1xx_hal_dma.o"
+"jishiqi\stm32f1xx_hal_cortex.o"
+"jishiqi\stm32f1xx_hal_pwr.o"
+"jishiqi\stm32f1xx_hal_flash.o"
+"jishiqi\stm32f1xx_hal_flash_ex.o"
+"jishiqi\stm32f1xx_hal_exti.o"
+"jishiqi\system_stm32f1xx.o"
+--strict --scatter "jishiqi\jishiqi.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "jishiqi.map" -o jishiqi\jishiqi.axf
